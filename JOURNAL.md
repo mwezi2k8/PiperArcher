@@ -1,6 +1,6 @@
 # Piper Archer RC — Build journal
 
-Total time spent — ___ h ___ min
+Total time spent — 12 hour 5 min
 
 I started with the Piper Archer STEP and went through the frame, the wings and the tail before figuring out where the electronics would go. The pictures below are CAD views.
 
