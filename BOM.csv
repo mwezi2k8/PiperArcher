@@ -1,0 +1,19 @@
+Subsystem,Part or specification,Quantity,Fit or selection notes,Source
+Propulsion,SunnySky X2216 V3 1100 KV short shaft,1,27.7 mm diameter and 34 mm body; verify firewall and shaft adapter against delivered motor,https://sunnyskyusa.com/products/sunnysky-x2216
+Propulsion,APC 10x5E Thin Electric LP10050E,2,One flight prop and one spare; hold until gear clearance is resolved and confirm current with a fresh 3S pack,https://www.apcprop.com/product/10x5e/
+Propulsion,Hobbywing Skywalker 40A V2 regular aircraft ESC,1,60 x 25 x 8 mm; isolate the ESC receiver lead's positive wire when using the external UBEC,https://www.hobbywing.com/en/uploads/file/20250930/64b726be7a56c9f415385f77683cdc46.pdf
+Power,Tattu 3S 1300 mAh 45C XT60,1,Nominal 72 x 35 x 23 mm and 114 g; leave room for leads and fore-aft adjustment,https://genstattu.com/tattu-1300mah-45c-3s1p-lipo-battery-pack-with-xt60-plug.html
+Power,Hobbywing 10A UBEC 2-6S aircraft version 30603000 or same-spec revision,1,43.1 x 32.3 x 12.5 mm body; set to 5 V and verify before connecting the receiver or servos,https://a.hobbywing.com/en/products/ubec-10a-2-6s152
+Radio,RadioMaster ER6 2.4 GHz ELRS PWM receiver,1,43 x 25 x 15 mm; use standard servo PWM and leave room for both antennas,https://radiomasterrc.com/collections/newest-product/products/er6-2-4ghz-elrs-pwm-receiver
+Radio,RadioMaster Pocket ELRS 2.4 GHz,1,Choose the ELRS variant and compatible firmware region and version; two compatible 18650 cells required,https://radiomasterrc.com/products/pocket-radio-controller-m2
+Controls,Hitec HS-65MG micro servo,4,One per aileron plus elevator and rudder; size horn geometry and verify torque for this airframe,https://hitecrcd.com/hs-65mg-metal-gear-analog-micro-servo/
+Controls,Control horns linkages and retainers,4 sets,Cut and fit after locating servo pockets; check free movement and backlash,
+Controls,Control surface hinges and servo mount hardware,1 set,Match each surface and construction method; ensure adequate pull-out strength,
+Mechanics,Firewall with motor mount and fasteners,1 set,Match the delivered motor and support thrust and torque loads; verify fastener engagement,
+Mechanics,Wing spar and joiner or carry-through,1 set,Select materials and section after confirming model construction and flight loads,
+Mechanics,Fuselage and tail frame with covering,1 set,Select materials and joints after checking mass and structural suitability,
+Mechanics,Revised nose gear and main gear with wheels and hardpoints,1 set,Design after resolving 10-inch propeller clearance; verify compression and wheel alignment,
+Power,XT60 main harness and regulated servo-power distribution,1 set,Rated for measured load; distribute 5 V to servos and receiver with common ground,
+Power,Battery tray anti-slip pad and straps,1 set,Secure the battery at the verified CG position,
+Wiring,Servo extensions and cable restraints,1 set,Measure once the parts fit and keep wiring clear of linkages,
+Bench equipment,3S-compatible LiPo balance charger and inline wattmeter,1 each,Use a charger configured for the specific pack and measure propulsion load with the wattmeter,
